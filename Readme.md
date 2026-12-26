@@ -4,10 +4,20 @@ Steps to set up SDL2 in both windows and linux without IDES!
 for Windows
 
 Download Mingw64 for Windows version "W64 builds posix seh ucrt rt"
+
+https://sourceforge.net/projects/mingw-w64-builds.mirror/files/latest/download
+
 Add mingw bin folder to system variable "path" and now you can use gcc command as c++ compiler in cmd
-Download SDL2 mingw64 version
-Download SDL2 mingw64 image
+
+
+Download SDL2 mingw64 version (latest at 25/12/2026):
+https://github.com/libsdl-org/SDL/releases/download/release-2.32.10/SDL2-devel-2.32.10-mingw.zip
+
+Download SDL2 mingw64 image (latest at 25/12/2026):
+https://github.com/libsdl-org/SDL_image/releases/download/release-2.8.12/SDL2_image-devel-2.8.12-mingw.zip
+
 Copy include, lib and bin folders from sdl2 image dir to normal sdl2 folder (it contains also these three folders, so add the contents from the image to the normal version)
+
 Create your project folder, inside, copy sdl2 lib folder to it in the root
 Create include dir in your project root dir and inside create sdl2 folder, inside, copy everything inside sdl2/include/SDL2
 now, in your root, paste all .dll files from sdl2 bin folder
